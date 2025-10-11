@@ -2,6 +2,8 @@
 
 A smart chatbot system that helps customers with restaurant menu inquiries and information using natural language processing.
 
+![Restaurant AI Assistant Interface](assets/screenshot.png)
+
 ## Features
 
 - 🤖 Interactive AI Chat Interface
