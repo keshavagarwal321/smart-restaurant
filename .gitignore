@@ -1,0 +1,44 @@
+# 🧠 Python Cache & Virtual Environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+venv/
+env/
+ENV/
+
+# 🚫 OS-specific files
+.DS_Store
+Thumbs.db
+
+# 🧰 IDE files
+.vscode/
+.idea/
+
+# 🔒 Environment and credentials
+.env
+.env.*
+*.json
+secrets/
+config.json
+credentials.json
+
+# 📦 Node.js frontend files (if any)
+node_modules/
+dist/
+build/
+
+# 🧾 Logs & temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 🗂️ Misc
+__MACOSX/
+
+# 🚫 Backup or temporary Python notebooks
+*.ipynb_checkpoints/
